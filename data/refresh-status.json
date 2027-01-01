@@ -109,47 +109,47 @@
     "yoycol": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:17:04.855Z",
+      "lastSuccess": "2026-12-31T23:41:12.465Z",
       "lastError": null,
       "productCount": 1591,
-      "nextCheck": 1798731821568,
-      "startedAt": "2026-12-31T15:13:41.568Z"
+      "nextCheck": 1798762234885,
+      "startedAt": "2026-12-31T23:40:34.885Z"
     },
     "printify": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:20:58.808Z",
+      "lastSuccess": "2026-12-31T23:43:27.137Z",
       "lastError": null,
-      "productCount": 3181,
-      "nextCheck": 1798732205014,
-      "startedAt": "2026-12-31T15:20:05.014Z"
+      "productCount": 3182,
+      "nextCheck": 1798762354592,
+      "startedAt": "2026-12-31T23:42:34.592Z"
     },
     "dreamship": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T16:01:12.724Z",
+      "lastSuccess": "2027-01-01T00:11:36.086Z",
       "lastError": null,
       "productCount": 312,
-      "nextCheck": 1798734670691,
-      "startedAt": "2026-12-31T16:01:10.691Z"
+      "nextCheck": 1798764094194,
+      "startedAt": "2027-01-01T00:11:34.194Z"
     },
     "prodigi": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:24:52.052Z",
+      "lastSuccess": "2026-12-31T23:43:35.774Z",
       "lastError": null,
       "productCount": 269,
-      "nextCheck": 1798732265448,
-      "startedAt": "2026-12-31T15:21:05.448Z"
+      "nextCheck": 1798762413834,
+      "startedAt": "2026-12-31T23:43:33.834Z"
     },
     "gearlaunch": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:26:23.495Z",
+      "lastSuccess": "2026-12-31T23:43:40.771Z",
       "lastError": null,
       "productCount": 72,
-      "nextCheck": 1798732550986,
-      "startedAt": "2026-12-31T15:25:50.986Z"
+      "nextCheck": 1798762418950,
+      "startedAt": "2026-12-31T23:43:38.950Z"
     },
     "merchone": {
       "state": "error",
@@ -157,62 +157,62 @@
       "lastSuccess": null,
       "lastError": "MerchOne katalog bağlantıları beklenenden az: 1",
       "productCount": 0,
-      "nextCheck": 1798729632499,
-      "startedAt": "2026-12-31T14:37:12.499Z"
+      "nextCheck": 1798762155395,
+      "startedAt": "2026-12-31T23:39:15.395Z"
     },
     "contrado": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T14:48:31.884Z",
+      "lastSuccess": "2026-12-31T23:40:25.410Z",
       "lastError": null,
       "productCount": 810,
-      "nextCheck": 1798729712202,
-      "startedAt": "2026-12-31T14:38:32.202Z"
+      "nextCheck": 1798762220248,
+      "startedAt": "2026-12-31T23:40:20.248Z"
     },
     "neatopod": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:32:50.405Z",
+      "lastSuccess": "2026-12-31T23:48:23.665Z",
       "lastError": null,
       "productCount": 292,
-      "nextCheck": 1798732968359,
-      "startedAt": "2026-12-31T15:32:48.359Z"
+      "nextCheck": 1798762701585,
+      "startedAt": "2026-12-31T23:48:21.585Z"
     },
     "pillowprofits": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:53:16.890Z",
+      "lastSuccess": "2027-01-01T00:10:56.461Z",
       "lastError": null,
       "productCount": 115,
-      "nextCheck": 1798734189070,
-      "startedAt": "2026-12-31T15:53:09.070Z"
+      "nextCheck": 1798764048796,
+      "startedAt": "2027-01-01T00:10:48.796Z"
     },
     "shirtee": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:29:18.853Z",
+      "lastSuccess": "2026-12-31T23:46:22.710Z",
       "lastError": null,
       "productCount": 305,
-      "nextCheck": 1798732746477,
-      "startedAt": "2026-12-31T15:29:06.477Z"
+      "nextCheck": 1798762570754,
+      "startedAt": "2026-12-31T23:46:10.754Z"
     },
     "getfuelpod": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:33:12.533Z",
+      "lastSuccess": "2026-12-31T23:48:45.309Z",
       "lastError": null,
       "productCount": 120,
-      "nextCheck": 1798732970415,
-      "startedAt": "2026-12-31T15:32:50.415Z"
+      "nextCheck": 1798762703666,
+      "startedAt": "2026-12-31T23:48:23.666Z"
     },
     "printops": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:33:14.431Z",
+      "lastSuccess": "2026-12-31T23:48:47.134Z",
       "lastError": null,
       "productCount": 64,
-      "nextCheck": 1798732992543,
-      "startedAt": "2026-12-31T15:33:12.543Z"
+      "nextCheck": 1798762725309,
+      "startedAt": "2026-12-31T23:48:45.309Z"
     },
     "finerworks": {
       "state": "error",
@@ -220,80 +220,80 @@
       "lastSuccess": null,
       "lastError": "FinerWorks: beklenenden az ürün (0)",
       "productCount": 0,
-      "nextCheck": 1798729673569,
-      "startedAt": "2026-12-31T14:37:53.569Z"
+      "nextCheck": 1798762196780,
+      "startedAt": "2026-12-31T23:39:56.780Z"
     },
     "sellfy": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:33:18.765Z",
+      "lastSuccess": "2026-12-31T23:48:51.414Z",
       "lastError": null,
       "productCount": 110,
-      "nextCheck": 1798732996655,
-      "startedAt": "2026-12-31T15:33:16.655Z"
+      "nextCheck": 1798762729377,
+      "startedAt": "2026-12-31T23:48:49.377Z"
     },
     "ownprint": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:33:20.755Z",
+      "lastSuccess": "2026-12-31T23:48:53.295Z",
       "lastError": null,
       "productCount": 31,
-      "nextCheck": 1798732998774,
-      "startedAt": "2026-12-31T15:33:18.774Z"
+      "nextCheck": 1798762731415,
+      "startedAt": "2026-12-31T23:48:51.415Z"
     },
     "oneprint": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:33:23.252Z",
+      "lastSuccess": "2026-12-31T23:48:55.840Z",
       "lastError": null,
       "productCount": 4,
-      "nextCheck": 1798733000765,
-      "startedAt": "2026-12-31T15:33:20.765Z"
+      "nextCheck": 1798762733296,
+      "startedAt": "2026-12-31T23:48:53.296Z"
     },
     "novatomato": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:34:24.168Z",
+      "lastSuccess": "2026-12-31T23:48:58.255Z",
       "lastError": null,
       "productCount": 51,
-      "nextCheck": 1798733003257,
-      "startedAt": "2026-12-31T15:33:23.257Z"
+      "nextCheck": 1798762735840,
+      "startedAt": "2026-12-31T23:48:55.840Z"
     },
     "printway": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:38:09.868Z",
+      "lastSuccess": "2026-12-31T23:49:00.394Z",
       "lastError": null,
       "productCount": 1113,
-      "nextCheck": 1798733064177,
-      "startedAt": "2026-12-31T15:34:24.177Z"
+      "nextCheck": 1798762738258,
+      "startedAt": "2026-12-31T23:48:58.258Z"
     },
     "subliminator": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:38:11.903Z",
+      "lastSuccess": "2026-12-31T23:49:02.497Z",
       "lastError": null,
       "productCount": 190,
-      "nextCheck": 1798733289878,
-      "startedAt": "2026-12-31T15:38:09.878Z"
+      "nextCheck": 1798762740395,
+      "startedAt": "2026-12-31T23:49:00.395Z"
     },
     "toaddit": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:38:31.793Z",
+      "lastSuccess": "2026-12-31T23:49:20.403Z",
       "lastError": null,
       "productCount": 1023,
-      "nextCheck": 1798733291913,
-      "startedAt": "2026-12-31T15:38:11.913Z"
+      "nextCheck": 1798762742498,
+      "startedAt": "2026-12-31T23:49:02.498Z"
     },
     "scalablepress": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:38:34.078Z",
+      "lastSuccess": "2027-01-01T00:01:25.536Z",
       "lastError": null,
-      "productCount": 2115,
-      "nextCheck": 1798733311802,
-      "startedAt": "2026-12-31T15:38:31.802Z"
+      "productCount": 2110,
+      "nextCheck": 1798762760404,
+      "startedAt": "2026-12-31T23:49:20.404Z"
     },
     "marketprint": {
       "state": "error",
@@ -301,17 +301,17 @@
       "lastSuccess": null,
       "lastError": "MarketPrint: beklenenden az ürün (0)",
       "productCount": 0,
-      "nextCheck": 1798729630358,
-      "startedAt": "2026-12-31T14:37:10.358Z"
+      "nextCheck": 1798762153644,
+      "startedAt": "2026-12-31T23:39:13.644Z"
     },
     "makeplayingcards": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:40:43.193Z",
+      "lastSuccess": "2027-01-01T00:01:31.300Z",
       "lastError": null,
       "productCount": 248,
-      "nextCheck": 1798733322736,
-      "startedAt": "2026-12-31T15:38:42.736Z"
+      "nextCheck": 1798763488750,
+      "startedAt": "2027-01-01T00:01:28.750Z"
     },
     "artelo": {
       "state": "error",
@@ -319,62 +319,62 @@
       "lastSuccess": null,
       "lastError": "Artelo: maliyet bloğu bulunamadı",
       "productCount": 0,
-      "nextCheck": 1798729627913,
-      "startedAt": "2026-12-31T14:37:07.913Z"
+      "nextCheck": 1798762152224,
+      "startedAt": "2026-12-31T23:39:12.224Z"
     },
     "promio": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T16:04:33.645Z",
+      "lastSuccess": "2027-01-01T00:13:49.397Z",
       "lastError": null,
       "productCount": 103,
-      "nextCheck": 1798734849160,
-      "startedAt": "2026-12-31T16:04:09.160Z"
+      "nextCheck": 1798764225641,
+      "startedAt": "2027-01-01T00:13:45.641Z"
     },
     "ecomerch": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:38:42.725Z",
+      "lastSuccess": "2027-01-01T00:01:28.749Z",
       "lastError": null,
       "productCount": 46,
-      "nextCheck": 1798733314088,
-      "startedAt": "2026-12-31T15:38:34.088Z"
+      "nextCheck": 1798763485537,
+      "startedAt": "2027-01-01T00:01:25.537Z"
     },
     "printgenie": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:41:22.408Z",
+      "lastSuccess": "2027-01-01T00:02:00.411Z",
       "lastError": null,
       "productCount": 72,
-      "nextCheck": 1798733443203,
-      "startedAt": "2026-12-31T15:40:43.203Z"
+      "nextCheck": 1798763491300,
+      "startedAt": "2027-01-01T00:01:31.300Z"
     },
     "lumaprints": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:33:16.645Z",
+      "lastSuccess": "2026-12-31T23:48:49.376Z",
       "lastError": null,
       "productCount": 674,
-      "nextCheck": 1798732994441,
-      "startedAt": "2026-12-31T15:33:14.441Z"
+      "nextCheck": 1798762727135,
+      "startedAt": "2026-12-31T23:48:47.135Z"
     },
     "shirtigo": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:53:30.678Z",
+      "lastSuccess": "2027-01-01T00:11:10.093Z",
       "lastError": null,
       "productCount": 142,
-      "nextCheck": 1798734203326,
-      "startedAt": "2026-12-31T15:53:23.326Z"
+      "nextCheck": 1798764062921,
+      "startedAt": "2027-01-01T00:11:02.921Z"
     },
     "printmood": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:18:48.532Z",
+      "lastSuccess": "2026-12-31T23:41:21.882Z",
       "lastError": null,
       "productCount": 101,
-      "nextCheck": 1798732024865,
-      "startedAt": "2026-12-31T15:17:04.865Z"
+      "nextCheck": 1798762277323,
+      "startedAt": "2026-12-31T23:41:17.323Z"
     },
     "inkpod": {
       "state": "error",
@@ -382,44 +382,44 @@
       "lastSuccess": null,
       "lastError": "fetch failed",
       "productCount": 0,
-      "nextCheck": 1798729633299,
-      "startedAt": "2026-12-31T14:37:13.299Z"
+      "nextCheck": 1798762156184,
+      "startedAt": "2026-12-31T23:39:16.184Z"
     },
     "pengine": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T16:02:32.429Z",
+      "lastSuccess": "2027-01-01T00:12:12.050Z",
       "lastError": null,
       "productCount": 98,
-      "nextCheck": 1798734706894,
-      "startedAt": "2026-12-31T16:01:46.894Z"
+      "nextCheck": 1798764128695,
+      "startedAt": "2027-01-01T00:12:08.695Z"
     },
     "printdropper": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T16:00:57.690Z",
+      "lastSuccess": "2027-01-01T00:11:21.807Z",
       "lastError": null,
       "productCount": 110,
-      "nextCheck": 1798734214753,
-      "startedAt": "2026-12-31T15:53:34.753Z"
+      "nextCheck": 1798764074121,
+      "startedAt": "2027-01-01T00:11:14.121Z"
     },
     "artofwhere": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:19:54.203Z",
+      "lastSuccess": "2026-12-31T23:42:25.108Z",
       "lastError": null,
       "productCount": 143,
-      "nextCheck": 1798732191147,
-      "startedAt": "2026-12-31T15:19:51.147Z"
+      "nextCheck": 1798762341948,
+      "startedAt": "2026-12-31T23:42:21.948Z"
     },
     "peecho": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:53:34.743Z",
+      "lastSuccess": "2027-01-01T00:11:14.120Z",
       "lastError": null,
       "productCount": 11,
-      "nextCheck": 1798734212837,
-      "startedAt": "2026-12-31T15:53:32.837Z"
+      "nextCheck": 1798764072191,
+      "startedAt": "2027-01-01T00:11:12.191Z"
     },
     "printpartners": {
       "state": "error",
@@ -427,8 +427,8 @@
       "lastSuccess": null,
       "lastError": "printpartners: beklenenden az kart (0)",
       "productCount": 0,
-      "nextCheck": 1798729627729,
-      "startedAt": "2026-12-31T14:37:07.729Z"
+      "nextCheck": 1798762152156,
+      "startedAt": "2026-12-31T23:39:12.156Z"
     },
     "beautyboss": {
       "state": "error",
@@ -436,17 +436,17 @@
       "lastSuccess": null,
       "lastError": "beautyboss: beklenenden az kart (0)",
       "productCount": 0,
-      "nextCheck": 1798729631736,
-      "startedAt": "2026-12-31T14:37:11.736Z"
+      "nextCheck": 1798762154844,
+      "startedAt": "2026-12-31T23:39:14.844Z"
     },
     "slaitepod": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T16:10:48.082Z",
+      "lastSuccess": "2027-01-01T00:14:13.537Z",
       "lastError": null,
       "productCount": 65,
-      "nextCheck": 1798735245296,
-      "startedAt": "2026-12-31T16:10:45.296Z"
+      "nextCheck": 1798764250529,
+      "startedAt": "2027-01-01T00:14:10.529Z"
     },
     "colouroo": {
       "state": "error",
@@ -454,17 +454,17 @@
       "lastSuccess": null,
       "lastError": "colouroo: beklenenden az kart (0)",
       "productCount": 0,
-      "nextCheck": 1798729629407,
-      "startedAt": "2026-12-31T14:37:09.407Z"
+      "nextCheck": 1798762152881,
+      "startedAt": "2026-12-31T23:39:12.881Z"
     },
     "zonkraft": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T16:10:49.999Z",
+      "lastSuccess": "2027-01-01T00:14:15.489Z",
       "lastError": null,
       "productCount": 1,
-      "nextCheck": 1798735248092,
-      "startedAt": "2026-12-31T16:10:48.092Z"
+      "nextCheck": 1798764253538,
+      "startedAt": "2027-01-01T00:14:13.538Z"
     },
     "zelaprint": {
       "state": "error",
@@ -472,224 +472,224 @@
       "lastSuccess": null,
       "lastError": "zelaprint: beklenenden az kart (0)",
       "productCount": 0,
-      "nextCheck": 1798729629069,
-      "startedAt": "2026-12-31T14:37:09.069Z"
+      "nextCheck": 1798762152573,
+      "startedAt": "2026-12-31T23:39:12.573Z"
     },
     "blurb": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:53:32.827Z",
+      "lastSuccess": "2027-01-01T00:11:12.190Z",
       "lastError": null,
       "productCount": 5,
-      "nextCheck": 1798734210688,
-      "startedAt": "2026-12-31T15:53:30.688Z"
+      "nextCheck": 1798764070093,
+      "startedAt": "2027-01-01T00:11:10.093Z"
     },
     "simpleprint": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:25:50.976Z",
+      "lastSuccess": "2026-12-31T23:43:38.949Z",
       "lastError": null,
       "productCount": 117,
-      "nextCheck": 1798732492053,
-      "startedAt": "2026-12-31T15:24:52.053Z"
+      "nextCheck": 1798762415775,
+      "startedAt": "2026-12-31T23:43:35.775Z"
     },
     "wooacry": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:45:11.078Z",
+      "lastSuccess": "2027-01-01T00:02:11.010Z",
       "lastError": null,
       "productCount": 354,
-      "nextCheck": 1798733482418,
-      "startedAt": "2026-12-31T15:41:22.418Z"
+      "nextCheck": 1798763520411,
+      "startedAt": "2027-01-01T00:02:00.411Z"
     },
     "whcc": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:48:06.924Z",
+      "lastSuccess": "2027-01-01T00:09:38.719Z",
       "lastError": null,
       "productCount": 67,
-      "nextCheck": 1798733848907,
-      "startedAt": "2026-12-31T15:47:28.907Z"
+      "nextCheck": 1798763976808,
+      "startedAt": "2027-01-01T00:09:36.808Z"
     },
     "fourthwall": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:52:01.496Z",
+      "lastSuccess": "2027-01-01T00:09:43.359Z",
       "lastError": null,
       "productCount": 490,
-      "nextCheck": 1798733889193,
-      "startedAt": "2026-12-31T15:48:09.193Z"
+      "nextCheck": 1798763981208,
+      "startedAt": "2027-01-01T00:09:41.208Z"
     },
     "customizingbox": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T16:26:42.609Z",
+      "lastSuccess": "2027-01-01T00:14:18.800Z",
       "lastError": null,
       "productCount": 1273,
-      "nextCheck": 1798735250009,
-      "startedAt": "2026-12-31T16:10:50.009Z"
+      "nextCheck": 1798764255490,
+      "startedAt": "2027-01-01T00:14:15.490Z"
     },
     "muzefab": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:30:58.698Z",
+      "lastSuccess": "2026-12-31T23:46:31.810Z",
       "lastError": null,
       "productCount": 147,
-      "nextCheck": 1798732765520,
-      "startedAt": "2026-12-31T15:29:25.520Z"
+      "nextCheck": 1798762589229,
+      "startedAt": "2026-12-31T23:46:29.229Z"
     },
     "snapwear": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T16:06:40.006Z",
+      "lastSuccess": "2027-01-01T00:14:02.968Z",
       "lastError": null,
       "productCount": 165,
-      "nextCheck": 1798734884113,
-      "startedAt": "2026-12-31T16:04:44.113Z"
+      "nextCheck": 1798764240207,
+      "startedAt": "2027-01-01T00:14:00.207Z"
     },
     "viviaprint": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T16:08:07.998Z",
+      "lastSuccess": "2027-01-01T00:14:05.384Z",
       "lastError": null,
       "productCount": 50,
-      "nextCheck": 1798735000017,
-      "startedAt": "2026-12-31T16:06:40.017Z"
+      "nextCheck": 1798764242969,
+      "startedAt": "2027-01-01T00:14:02.969Z"
     },
     "printonic": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T16:10:27.583Z",
+      "lastSuccess": "2027-01-01T00:14:07.315Z",
       "lastError": null,
       "productCount": 101,
-      "nextCheck": 1798735088008,
-      "startedAt": "2026-12-31T16:08:08.008Z"
+      "nextCheck": 1798764245384,
+      "startedAt": "2027-01-01T00:14:05.384Z"
     },
     "merchfactory": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T16:10:45.286Z",
+      "lastSuccess": "2027-01-01T00:14:10.528Z",
       "lastError": null,
       "productCount": 21,
-      "nextCheck": 1798735227593,
-      "startedAt": "2026-12-31T16:10:27.593Z"
+      "nextCheck": 1798764247315,
+      "startedAt": "2027-01-01T00:14:07.315Z"
     },
     "printiturk": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T14:38:11.751Z",
+      "lastSuccess": "2026-12-31T23:40:09.336Z",
       "lastError": null,
-      "productCount": 21,
-      "nextCheck": 1798729677908,
-      "startedAt": "2026-12-31T14:37:57.908Z"
+      "productCount": 22,
+      "nextCheck": 1798762205588,
+      "startedAt": "2026-12-31T23:40:05.588Z"
     },
     "printdoors": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:53:09.060Z",
+      "lastSuccess": "2027-01-01T00:10:48.795Z",
       "lastError": null,
       "productCount": 1775,
-      "nextCheck": 1798734126718,
-      "startedAt": "2026-12-31T15:52:06.718Z"
+      "nextCheck": 1798763987915,
+      "startedAt": "2027-01-01T00:09:47.915Z"
     },
     "kincustom": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:26:59.901Z",
+      "lastSuccess": "2026-12-31T23:44:07.476Z",
       "lastError": null,
       "productCount": 157,
-      "nextCheck": 1798732615204,
-      "startedAt": "2026-12-31T15:26:55.204Z"
+      "nextCheck": 1798762442726,
+      "startedAt": "2026-12-31T23:44:02.726Z"
     },
     "popcustoms": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:27:34.482Z",
+      "lastSuccess": "2026-12-31T23:44:44.614Z",
       "lastError": null,
       "productCount": 826,
-      "nextCheck": 1798732619911,
-      "startedAt": "2026-12-31T15:26:59.911Z"
+      "nextCheck": 1798762447477,
+      "startedAt": "2026-12-31T23:44:07.477Z"
     },
     "peaprint": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:27:38.972Z",
+      "lastSuccess": "2026-12-31T23:44:47.952Z",
       "lastError": null,
       "productCount": 1248,
-      "nextCheck": 1798732654492,
-      "startedAt": "2026-12-31T15:27:34.492Z"
+      "nextCheck": 1798762484615,
+      "startedAt": "2026-12-31T23:44:44.615Z"
     },
     "tshirtgang": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:27:43.411Z",
+      "lastSuccess": "2026-12-31T23:44:51.768Z",
       "lastError": null,
       "productCount": 39,
-      "nextCheck": 1798732658982,
-      "startedAt": "2026-12-31T15:27:38.982Z"
+      "nextCheck": 1798762487953,
+      "startedAt": "2026-12-31T23:44:47.953Z"
     },
     "ogo": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:27:56.337Z",
+      "lastSuccess": "2026-12-31T23:45:03.343Z",
       "lastError": null,
       "productCount": 42,
-      "nextCheck": 1798732663421,
-      "startedAt": "2026-12-31T15:27:43.421Z"
+      "nextCheck": 1798762491769,
+      "startedAt": "2026-12-31T23:44:51.769Z"
     },
     "printegy": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T16:04:09.149Z",
+      "lastSuccess": "2027-01-01T00:13:45.640Z",
       "lastError": null,
       "productCount": 24,
-      "nextCheck": 1798734844100,
-      "startedAt": "2026-12-31T16:04:04.100Z"
+      "nextCheck": 1798764220990,
+      "startedAt": "2027-01-01T00:13:40.990Z"
     },
     "podbase": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:27:58.417Z",
+      "lastSuccess": "2026-12-31T23:45:05.400Z",
       "lastError": null,
       "productCount": 26,
-      "nextCheck": 1798732676347,
-      "startedAt": "2026-12-31T15:27:56.347Z"
+      "nextCheck": 1798762503344,
+      "startedAt": "2026-12-31T23:45:03.344Z"
     },
     "qikink": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:26:50.211Z",
+      "lastSuccess": "2026-12-31T23:44:02.725Z",
       "lastError": null,
       "productCount": 99,
-      "nextCheck": 1798732583505,
-      "startedAt": "2026-12-31T15:26:23.505Z"
+      "nextCheck": 1798762420772,
+      "startedAt": "2026-12-31T23:43:40.772Z"
     },
     "merchize": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:29:06.467Z",
+      "lastSuccess": "2026-12-31T23:46:10.754Z",
       "lastError": null,
-      "productCount": 904,
-      "nextCheck": 1798732678427,
-      "startedAt": "2026-12-31T15:27:58.427Z"
+      "productCount": 903,
+      "nextCheck": 1798762505400,
+      "startedAt": "2026-12-31T23:45:05.400Z"
     },
     "printrove": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:31:02.118Z",
+      "lastSuccess": "2026-12-31T23:46:34.917Z",
       "lastError": null,
       "productCount": 30,
-      "nextCheck": 1798732858708,
-      "startedAt": "2026-12-31T15:30:58.708Z"
+      "nextCheck": 1798762591811,
+      "startedAt": "2026-12-31T23:46:31.811Z"
     },
     "inkthreadable": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T16:04:04.090Z",
+      "lastSuccess": "2027-01-01T00:13:40.989Z",
       "lastError": null,
       "productCount": 182,
-      "nextCheck": 1798734752439,
-      "startedAt": "2026-12-31T16:02:32.439Z"
+      "nextCheck": 1798764132051,
+      "startedAt": "2027-01-01T00:12:12.051Z"
     },
     "papello": {
       "state": "error",
@@ -697,107 +697,107 @@
       "lastSuccess": null,
       "lastError": "Doğrulanmış fiyat yok",
       "productCount": 0,
-      "nextCheck": 1798732610221,
-      "startedAt": "2026-12-31T15:26:50.221Z"
+      "nextCheck": 1798762197162,
+      "startedAt": "2026-12-31T23:39:57.162Z"
     },
     "twofifteen": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T16:01:41.922Z",
+      "lastSuccess": "2027-01-01T00:12:03.423Z",
       "lastError": null,
       "productCount": 124,
-      "nextCheck": 1798734672735,
-      "startedAt": "2026-12-31T16:01:12.735Z"
+      "nextCheck": 1798764096087,
+      "startedAt": "2027-01-01T00:11:36.087Z"
     },
     "goquadra": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:29:25.510Z",
+      "lastSuccess": "2026-12-31T23:46:29.228Z",
       "lastError": null,
       "productCount": 2,
-      "nextCheck": 1798732758863,
-      "startedAt": "2026-12-31T15:29:18.863Z"
+      "nextCheck": 1798762582710,
+      "startedAt": "2026-12-31T23:46:22.710Z"
     },
     "gearment": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T14:48:41.566Z",
+      "lastSuccess": "2026-12-31T23:40:34.884Z",
       "lastError": null,
       "productCount": 75,
-      "nextCheck": 1798730311885,
-      "startedAt": "2026-12-31T14:48:31.885Z"
+      "nextCheck": 1798762225411,
+      "startedAt": "2026-12-31T23:40:25.411Z"
     },
     "burgerprints": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:31:04.647Z",
+      "lastSuccess": "2026-12-31T23:46:37.119Z",
       "lastError": null,
       "productCount": 748,
-      "nextCheck": 1798732862128,
-      "startedAt": "2026-12-31T15:31:02.128Z"
+      "nextCheck": 1798762594918,
+      "startedAt": "2026-12-31T23:46:34.918Z"
     },
     "teelaunch": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T14:38:32.201Z",
+      "lastSuccess": "2026-12-31T23:40:20.248Z",
       "lastError": null,
       "productCount": 142,
-      "nextCheck": 1798729695432,
-      "startedAt": "2026-12-31T14:38:15.432Z"
+      "nextCheck": 1798762213507,
+      "startedAt": "2026-12-31T23:40:13.507Z"
     },
     "jetprint": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:31:10.148Z",
+      "lastSuccess": "2026-12-31T23:46:42.276Z",
       "lastError": null,
       "productCount": 151,
-      "nextCheck": 1798732864658,
-      "startedAt": "2026-12-31T15:31:04.658Z"
+      "nextCheck": 1798762597120,
+      "startedAt": "2026-12-31T23:46:37.120Z"
     },
     "aop": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:19:48.775Z",
+      "lastSuccess": "2026-12-31T23:42:19.677Z",
       "lastError": null,
       "productCount": 131,
-      "nextCheck": 1798732181913,
-      "startedAt": "2026-12-31T15:19:41.913Z"
+      "nextCheck": 1798762332830,
+      "startedAt": "2026-12-31T23:42:12.830Z"
     },
     "treatpod": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:31:13.000Z",
+      "lastSuccess": "2026-12-31T23:46:45.164Z",
       "lastError": null,
       "productCount": 689,
-      "nextCheck": 1798732870157,
-      "startedAt": "2026-12-31T15:31:10.157Z"
+      "nextCheck": 1798762602277,
+      "startedAt": "2026-12-31T23:46:42.277Z"
     },
     "printshrimp": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T16:01:44.312Z",
+      "lastSuccess": "2027-01-01T00:12:05.712Z",
       "lastError": null,
       "productCount": 1,
-      "nextCheck": 1798734701932,
-      "startedAt": "2026-12-31T16:01:41.932Z"
+      "nextCheck": 1798764123424,
+      "startedAt": "2027-01-01T00:12:03.424Z"
     },
     "digitalondemand": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:31:15.245Z",
+      "lastSuccess": "2026-12-31T23:46:47.362Z",
       "lastError": null,
       "productCount": 140,
-      "nextCheck": 1798732873010,
-      "startedAt": "2026-12-31T15:31:13.010Z"
+      "nextCheck": 1798762605165,
+      "startedAt": "2026-12-31T23:46:45.165Z"
     },
     "jumbodtg": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:31:17.695Z",
+      "lastSuccess": "2026-12-31T23:46:49.768Z",
       "lastError": null,
       "productCount": 73,
-      "nextCheck": 1798732875255,
-      "startedAt": "2026-12-31T15:31:15.255Z"
+      "nextCheck": 1798762607363,
+      "startedAt": "2026-12-31T23:46:47.363Z"
     },
     "merchfarm": {
       "state": "error",
@@ -805,17 +805,17 @@
       "lastSuccess": null,
       "lastError": "HTTP 402",
       "productCount": 0,
-      "nextCheck": 1798729632323,
-      "startedAt": "2026-12-31T14:37:12.323Z"
+      "nextCheck": 1798762155281,
+      "startedAt": "2026-12-31T23:39:15.281Z"
     },
     "miamerchandise": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:31:20.605Z",
+      "lastSuccess": "2026-12-31T23:46:52.664Z",
       "lastError": null,
       "productCount": 148,
-      "nextCheck": 1798732877705,
-      "startedAt": "2026-12-31T15:31:17.705Z"
+      "nextCheck": 1798762609769,
+      "startedAt": "2026-12-31T23:46:49.769Z"
     },
     "picthegift": {
       "state": "error",
@@ -823,44 +823,44 @@
       "lastSuccess": null,
       "lastError": "Satın alınabilir fiyatlı ürün bulunamadı",
       "productCount": 0,
-      "nextCheck": 1798729626028,
-      "startedAt": "2026-12-31T14:37:06.028Z"
+      "nextCheck": 1798762150162,
+      "startedAt": "2026-12-31T23:39:10.162Z"
     },
     "rakiline": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:31:22.825Z",
+      "lastSuccess": "2026-12-31T23:46:54.881Z",
       "lastError": null,
       "productCount": 5,
-      "nextCheck": 1798732880615,
-      "startedAt": "2026-12-31T15:31:20.615Z"
+      "nextCheck": 1798762612665,
+      "startedAt": "2026-12-31T23:46:52.665Z"
     },
     "superfastpod": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:31:25.345Z",
+      "lastSuccess": "2026-12-31T23:46:57.235Z",
       "lastError": null,
       "productCount": 55,
-      "nextCheck": 1798732882835,
-      "startedAt": "2026-12-31T15:31:22.835Z"
+      "nextCheck": 1798762614881,
+      "startedAt": "2026-12-31T23:46:54.881Z"
     },
     "blackfishclothing": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:21:05.438Z",
+      "lastSuccess": "2026-12-31T23:43:33.833Z",
       "lastError": null,
       "productCount": 230,
-      "nextCheck": 1798732258818,
-      "startedAt": "2026-12-31T15:20:58.818Z"
+      "nextCheck": 1798762407138,
+      "startedAt": "2026-12-31T23:43:27.138Z"
     },
     "merchr": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T14:38:15.431Z",
+      "lastSuccess": "2026-12-31T23:40:13.506Z",
       "lastError": null,
       "productCount": 88,
-      "nextCheck": 1798729691761,
-      "startedAt": "2026-12-31T14:38:11.761Z"
+      "nextCheck": 1798762209336,
+      "startedAt": "2026-12-31T23:40:09.336Z"
     },
     "blinkstore": {
       "state": "error",
@@ -868,26 +868,26 @@
       "lastSuccess": null,
       "lastError": "HTTP 404",
       "productCount": 0,
-      "nextCheck": 1798729673428,
-      "startedAt": "2026-12-31T14:37:53.428Z"
+      "nextCheck": 1798762196664,
+      "startedAt": "2026-12-31T23:39:56.664Z"
     },
     "blanka": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:48:09.192Z",
+      "lastSuccess": "2027-01-01T00:09:41.208Z",
       "lastError": null,
       "productCount": 129,
-      "nextCheck": 1798733886934,
-      "startedAt": "2026-12-31T15:48:06.934Z"
+      "nextCheck": 1798763978720,
+      "startedAt": "2027-01-01T00:09:38.720Z"
     },
     "stationeryhq": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:53:23.316Z",
+      "lastSuccess": "2027-01-01T00:11:02.921Z",
       "lastError": null,
       "productCount": 274,
-      "nextCheck": 1798734196903,
-      "startedAt": "2026-12-31T15:53:16.903Z"
+      "nextCheck": 1798764056462,
+      "startedAt": "2027-01-01T00:10:56.462Z"
     },
     "oowia": {
       "state": "error",
@@ -895,53 +895,53 @@
       "lastSuccess": null,
       "lastError": "HTTP 403",
       "productCount": 0,
-      "nextCheck": 1798729627660,
-      "startedAt": "2026-12-31T14:37:07.660Z"
+      "nextCheck": 1798762152060,
+      "startedAt": "2026-12-31T23:39:12.060Z"
     },
     "backstoryprints": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T16:01:46.884Z",
+      "lastSuccess": "2027-01-01T00:12:08.694Z",
       "lastError": null,
       "productCount": 36,
-      "nextCheck": 1798734704322,
-      "startedAt": "2026-12-31T16:01:44.322Z"
+      "nextCheck": 1798764125713,
+      "startedAt": "2027-01-01T00:12:05.713Z"
     },
     "artovo": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T16:04:36.186Z",
+      "lastSuccess": "2027-01-01T00:13:51.838Z",
       "lastError": null,
       "productCount": 27,
-      "nextCheck": 1798734873655,
-      "startedAt": "2026-12-31T16:04:33.655Z"
+      "nextCheck": 1798764229398,
+      "startedAt": "2027-01-01T00:13:49.398Z"
     },
     "prinstant": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T16:04:38.685Z",
+      "lastSuccess": "2027-01-01T00:13:54.341Z",
       "lastError": null,
       "productCount": 17,
-      "nextCheck": 1798734876196,
-      "startedAt": "2026-12-31T16:04:36.196Z"
+      "nextCheck": 1798764231839,
+      "startedAt": "2027-01-01T00:13:51.839Z"
     },
     "alerioprint": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T16:04:41.061Z",
+      "lastSuccess": "2027-01-01T00:13:56.544Z",
       "lastError": null,
       "productCount": 9,
-      "nextCheck": 1798734878695,
-      "startedAt": "2026-12-31T16:04:38.695Z"
+      "nextCheck": 1798764234342,
+      "startedAt": "2027-01-01T00:13:54.342Z"
     },
     "podhut": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T16:04:44.092Z",
+      "lastSuccess": "2027-01-01T00:14:00.207Z",
       "lastError": null,
       "productCount": 88,
-      "nextCheck": 1798734881071,
-      "startedAt": "2026-12-31T16:04:41.071Z"
+      "nextCheck": 1798764236545,
+      "startedAt": "2027-01-01T00:13:56.545Z"
     },
     "dogediy": {
       "state": "error",
@@ -949,98 +949,98 @@
       "lastSuccess": null,
       "lastError": "HTTP 404",
       "productCount": 0,
-      "nextCheck": 1798729627124,
-      "startedAt": "2026-12-31T14:37:07.124Z"
+      "nextCheck": 1798762151498,
+      "startedAt": "2026-12-31T23:39:11.498Z"
     },
     "teelabs": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T14:37:57.907Z",
+      "lastSuccess": "2026-12-31T23:40:05.587Z",
       "lastError": null,
       "productCount": 52,
-      "nextCheck": 1798729674333,
-      "startedAt": "2026-12-31T14:37:54.333Z"
+      "nextCheck": 1798762202210,
+      "startedAt": "2026-12-31T23:40:02.210Z"
     },
     "candlebuilders": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:19:51.137Z",
+      "lastSuccess": "2026-12-31T23:42:21.947Z",
       "lastError": null,
       "productCount": 11,
-      "nextCheck": 1798732188785,
-      "startedAt": "2026-12-31T15:19:48.785Z"
+      "nextCheck": 1798762339677,
+      "startedAt": "2026-12-31T23:42:19.677Z"
     },
     "printy6": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:31:29.906Z",
+      "lastSuccess": "2026-12-31T23:47:01.122Z",
       "lastError": null,
       "productCount": 140,
-      "nextCheck": 1798732885355,
-      "startedAt": "2026-12-31T15:31:25.355Z"
+      "nextCheck": 1798762617236,
+      "startedAt": "2026-12-31T23:46:57.236Z"
     },
     "interestprint": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:32:48.349Z",
+      "lastSuccess": "2026-12-31T23:48:21.585Z",
       "lastError": null,
       "productCount": 3533,
-      "nextCheck": 1798732889916,
-      "startedAt": "2026-12-31T15:31:29.916Z"
+      "nextCheck": 1798762621123,
+      "startedAt": "2026-12-31T23:47:01.123Z"
     },
     "artsadd": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:19:41.903Z",
+      "lastSuccess": "2026-12-31T23:42:12.830Z",
       "lastError": null,
       "productCount": 1014,
-      "nextCheck": 1798732128542,
-      "startedAt": "2026-12-31T15:18:48.542Z"
+      "nextCheck": 1798762281883,
+      "startedAt": "2026-12-31T23:41:21.883Z"
     },
     "tapstitch": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:20:05.004Z",
+      "lastSuccess": "2026-12-31T23:42:34.591Z",
       "lastError": null,
       "productCount": 1361,
-      "nextCheck": 1798732194213,
-      "startedAt": "2026-12-31T15:19:54.213Z"
+      "nextCheck": 1798762345109,
+      "startedAt": "2026-12-31T23:42:25.109Z"
     },
     "printful": {
       "state": "ready",
       "intervalMinutes": 60,
-      "lastSuccess": "2026-12-31T15:14:51.446Z",
+      "lastSuccess": "2026-12-31T23:41:17.322Z",
       "lastError": null,
       "productCount": 606,
-      "nextCheck": 1798732121568,
-      "startedAt": "2026-12-31T14:48:41.568Z"
+      "nextCheck": 1798764072465,
+      "startedAt": "2026-12-31T23:41:12.465Z"
     },
     "printkk": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:47:28.897Z",
+      "lastSuccess": "2027-01-01T00:09:36.808Z",
       "lastError": null,
       "productCount": 1774,
-      "nextCheck": 1798733711087,
-      "startedAt": "2026-12-31T15:45:11.087Z"
+      "nextCheck": 1798763531011,
+      "startedAt": "2027-01-01T00:02:11.011Z"
     },
     "podpartner": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T15:52:06.708Z",
+      "lastSuccess": "2027-01-01T00:09:47.914Z",
       "lastError": null,
       "productCount": 219,
-      "nextCheck": 1798734121505,
-      "startedAt": "2026-12-31T15:52:01.505Z"
+      "nextCheck": 1798763983359,
+      "startedAt": "2027-01-01T00:09:43.359Z"
     },
     "inkedjoy": {
       "state": "ready",
       "intervalMinutes": 30,
-      "lastSuccess": "2026-12-31T16:01:10.682Z",
+      "lastSuccess": "2027-01-01T00:11:34.193Z",
       "lastError": null,
       "productCount": 1492,
-      "nextCheck": 1798734657700,
-      "startedAt": "2026-12-31T16:00:57.700Z"
+      "nextCheck": 1798764081808,
+      "startedAt": "2027-01-01T00:11:21.808Z"
     }
   }
 }
